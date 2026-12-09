@@ -1,8 +1,9 @@
 <p>
   <a href="https://github.com/Fanka0921">
     <picture>
-      <source media="(max-width: 600px)" srcset="assets/hero-narrow.svg">
-      <img src="assets/hero.svg" width="100%" alt="潮汐手记 · Mr.Fanka · 黄昏海湾的动态灯塔插画">
+      <source media="(max-width: 600px)" srcset="assets/scene-narrow.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/scene-dark.svg">
+      <img src="assets/scene-light.svg" width="100%" alt="Mr.Fanka · 游戏开发 · Cocos Creator · 像素角色与鲸鱼动画">
     </picture>
   </a>
 </p>
@@ -21,4 +22,4 @@
   <img src="assets/contributions.svg" width="100%" alt="最近一年 GitHub 贡献日历，每天由 GitHub Actions 更新">
 </a>
 
-<sub><a href="https://github.com/Fanka0921/Fanka0921/actions/workflows/refresh.yml">主页更新记录</a> · 视觉参考 <a href="https://github.com/ccch1mneyyy/ccch1mneyyy">Chimney</a></sub>
+<sub><a href="https://github.com/Fanka0921/Fanka0921/actions/workflows/refresh.yml">主页更新记录</a> · 封面动画来自 <a href="https://github.com/ccch1mneyyy/ccch1mneyyy/tree/c974c00597329f8289f5c76892631057814f95e5/assets">Chimney 的原始 SVG</a>，个人文字已替换</sub>
