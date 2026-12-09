@@ -5,7 +5,7 @@
     svg { --paper:#f4f0e9; --ink:#303b50; --muted:#585f71; --line:#d9cdbf; --accent:#98664a; --quiet:#e7dfd7; --low:#caa58d; --middle:#a97b65; --high:#865c61; --peak:#5e465d; }
     @media(prefers-color-scheme:dark) { svg { --paper:#161e2e; --ink:#efe3d1; --muted:#b7bac9; --line:#434555; --accent:#e6b38d; --quiet:#29334a; --low:#866372; --middle:#ae7e85; --high:#d49a8d; --peak:#ffe1b1; } }
   </style>
-  <rect x=".5" y=".5" width="959" height="281" rx="3" fill="var(--paper)" stroke="var(--line)"/>
+  <rect x=".5" y=".5" width="959" height="281" rx="3" fill="none" stroke="var(--line)"/>
   <path d="M27 95h906m-906 141h906" stroke="var(--line)"/>
   <g font-family="Georgia,'Songti SC',SimSun,serif">
     <text x="27" y="36" fill="var(--accent)" font-size="16" letter-spacing="3">THE PAST YEAR</text>
