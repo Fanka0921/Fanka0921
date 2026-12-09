@@ -11,7 +11,7 @@ const query = `query ProfileCalendar($login: String!, $from: DateTime!, $to: Dat
   }
 }`;
 
-const colors = ['#283451', '#205c59', '#278b77', '#40b898', '#81efc8'];
+const colors = ['--quiet', '--low', '--middle', '--high', '--peak'];
 const levels = ['NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE', 'THIRD_QUARTILE', 'FOURTH_QUARTILE'];
 const number = new Intl.NumberFormat('en-US');
 
@@ -58,7 +58,7 @@ export function renderCalendar({ totalContributions, weeks }) {
       return {
         date,
         active: contributionCount > 0,
-        cell: `<rect x="${27 + column * 17}" y="${114 + weekday * 17}" width="13" height="13" rx="2" fill="${colors[level]}"><title>${date}: ${contributionCount}</title></rect>`,
+        cell: `<rect x="${27 + column * 17}" y="${114 + weekday * 17}" width="13" height="13" rx="2" fill="var(${colors[level]})"><title>${date}: ${contributionCount}</title></rect>`,
       };
     })
   );
@@ -68,15 +68,20 @@ export function renderCalendar({ totalContributions, weeks }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" aria-labelledby="title desc">
   <title id="title">GitHub contributions</title>
   <desc id="desc">${totalContributions} contributions across ${activeDays} active days, ${dateRange}.</desc>
-  <rect x="1" y="1" width="958" height="280" rx="16" fill="#141e36" stroke="#516397" stroke-width="2"/>
-  <g font-family="ui-monospace, Consolas, monospace">
-    <text x="27" y="37" fill="#81efc8" font-size="19" font-weight="bold" letter-spacing="2">02 / ACTIVITY MAP</text>
-    <text x="27" y="77" fill="#e8f0ff" font-size="26" font-weight="bold">${number.format(totalContributions)} contributions</text>
-    <text x="933" y="77" text-anchor="end" fill="#bdcbed" font-size="19">${number.format(activeDays)} active days</text>
-    <text x="27" y="257" fill="#bdcbed" font-size="17">${dateRange}</text>
-    <text x="765" y="257" fill="#bdcbed" font-size="17">Less</text>
-    ${colors.map((color, index) => `<rect x="${818 + index * 15}" y="244" width="12" height="12" rx="2" fill="${color}"/>`).join('')}
-    <text x="933" y="257" text-anchor="end" fill="#bdcbed" font-size="17">More</text>
+  <style>
+    svg { --paper:#f4f0e9; --ink:#303b50; --muted:#585f71; --line:#d9cdbf; --accent:#98664a; --quiet:#e7dfd7; --low:#caa58d; --middle:#a97b65; --high:#865c61; --peak:#5e465d; }
+    @media(prefers-color-scheme:dark) { svg { --paper:#161e2e; --ink:#efe3d1; --muted:#b7bac9; --line:#434555; --accent:#e6b38d; --quiet:#29334a; --low:#866372; --middle:#ae7e85; --high:#d49a8d; --peak:#ffe1b1; } }
+  </style>
+  <rect x=".5" y=".5" width="959" height="281" rx="3" fill="var(--paper)" stroke="var(--line)"/>
+  <path d="M27 95h906m-906 141h906" stroke="var(--line)"/>
+  <g font-family="Georgia,'Songti SC',SimSun,serif">
+    <text x="27" y="36" fill="var(--accent)" font-size="16" letter-spacing="3">THE PAST YEAR</text>
+    <text x="27" y="73" fill="var(--ink)" font-size="30">${number.format(totalContributions)} contributions</text>
+    <text x="933" y="73" text-anchor="end" fill="var(--muted)" font-size="22">${number.format(activeDays)} active days</text>
+    <text x="27" y="263" fill="var(--muted)" font-size="18">${dateRange}</text>
+    <text x="765" y="263" fill="var(--muted)" font-size="17">Less</text>
+    ${colors.map((color, index) => `<rect x="${818 + index * 15}" y="251" width="12" height="12" rx="2" fill="var(${color})"/>`).join('')}
+    <text x="933" y="263" text-anchor="end" fill="var(--muted)" font-size="17">More</text>
   </g>
   ${days.map(({ cell }) => cell).join('\n  ')}
 </svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="100" viewBox="0 0 900 100" role="img" aria-labelledby="title">
+  <title id="title">游戏开发手记 · Cocos Creator / TypeScript / Unreal Engine</title>
+  <style>
+    svg { --paper:#f4f0e9; --ink:#303b50; --muted:#585f71; --line:#d9cdbf; --accent:#98664a; }
+    @media(prefers-color-scheme:dark) { svg { --paper:#161e2e; --ink:#efe3d1; --muted:#b7bac9; --line:#434555; --accent:#e6b38d; } }
+    .light { animation:pulse 5s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity:.4 } 50% { opacity:1 } }
+    @media(prefers-reduced-motion:reduce) { .light { animation:none } }
+  </style>
+  <rect x=".5" y=".5" width="899" height="99" rx="3" fill="var(--paper)" stroke="var(--line)"/>
+  <path d="M20 20h60v60H20z" fill="none" stroke="var(--line)"/>
+  <g fill="none" stroke="var(--accent)" stroke-width="2"><path d="M39 40l-9 10 9 10m22-20 9 10-9 10m-6-24-10 28"/></g>
+  <g font-family="Georgia,'Songti SC',SimSun,serif">
+    <text x="102" y="46" font-size="26" fill="var(--ink)">游戏开发手记</text>
+    <text x="103" y="73" font-size="17" fill="var(--muted)">Cocos Creator · TypeScript · Unreal Engine 5</text>
+    <text x="871" y="56" text-anchor="end" font-size="17" fill="var(--accent)">Repositories ↗</text>
+  </g>
+  <circle class="light" cx="76" cy="24" r="3" fill="var(--accent)"/>
+</svg>
