@@ -4,7 +4,7 @@
   <img src="assets/hero.svg" width="100%" alt="Fanka0921 — Game Dev Log 像素游戏风格动态封面">
 </a>
 
-我是 Mr.Fanka，有 8 年 Cocos Creator 主程开发经验。平时做游戏玩法和客户端系统，也在学习 Unreal Engine 5：先用蓝图跑通玩法，再结合实际功能补 C++。
+我是 Mr.Fanka，有 8 年 Cocos Creator 主程开发经验
 
 `Cocos Creator` · `TypeScript` · `UE5 / Blueprint 学习中`
 
