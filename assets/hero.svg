@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228" role="img" aria-labelledby="title">
+  <title id="title">FANKA0921 / GAME DEV LOG</title>
+  <defs>
+    <linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#101831"/><stop offset="1" stop-color="#253359"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a8bcff" stroke-opacity=".09"/></pattern>
+  </defs>
+  <style>
+    .pilot { animation: hop 2.8s ease-in-out infinite; }
+    .coin { animation: glow 2.8s ease-in-out infinite; }
+    @keyframes hop { 0%, 38%, 80%, 100% { transform: translateY(0); } 60% { transform: translateY(-22px); } }
+    @keyframes glow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .pilot, .coin { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="958" height="226" rx="16" fill="url(#sky)" stroke="#516397" stroke-width="2"/>
+  <rect x="2" y="2" width="956" height="224" rx="15" fill="url(#grid)"/>
+  <g fill="#e8f0ff" font-family="ui-monospace, Consolas, monospace">
+    <text x="42" y="54" fill="#81efc8" font-size="19" font-weight="700" letter-spacing="2">01 / PLAYER PROFILE</text>
+    <text x="38" y="111" font-size="51" font-weight="700" letter-spacing="1">FANKA0921</text>
+    <text x="42" y="155" fill="#bdcbed" font-size="24" letter-spacing="3">GAME DEV LOG</text>
+    <text x="42" y="197" fill="#81efc8" font-size="17">[ COCOS CREATOR ]   [ UE5 STUDY ]</text>
+  </g>
+  <path fill="#354772" d="M562 187v-20h24v-20h38v-20h25v-20h24v20h25v20h37v20h37v20zm231 0v-20h23v-22h24v-22h24v-22h24v22h24v22h24v42z"/>
+  <path fill="#101831" d="M553 188h382v18H553z"/>
+  <path stroke="#81efc8" stroke-width="3" d="M553 188h382"/>
+  <g class="pilot" shape-rendering="crispEdges">
+    <path fill="#647bff" d="M693 146h11v-8h23v8h8v29h-7v12h-10v-10h-10v10h-10v-12h-5z"/>
+    <path fill="#bdf6ff" d="M706 149h23v12h-23z"/><path fill="#101831" d="M723 150h4v8h-4z"/>
+    <path fill="#94a6ff" d="M686 159h7v14h-7z"/>
+  </g>
+  <g class="coin" fill="#ffdb82"><path d="M774 110h10v10h10v10h-10v10h-10v-10h-10v-10h10z"/><path opacity=".5" d="M855 42h6v6h6v6h-6v6h-6v-6h-6v-6h6z"/></g>
+</svg>

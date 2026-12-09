@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub activity map</title>
+  <desc id="desc">Waiting for the first GitHub Actions refresh.</desc>
+  <rect x="1" y="1" width="958" height="162" rx="16" fill="#141e36" stroke="#516397" stroke-width="2"/>
+  <g font-family="ui-monospace, Consolas, monospace">
+    <text x="27" y="37" fill="#81efc8" font-size="19" font-weight="bold" letter-spacing="2">02 / ACTIVITY MAP</text>
+    <text x="27" y="86" fill="#e8f0ff" font-size="26" font-weight="bold">Awaiting first refresh</text>
+    <text x="27" y="122" fill="#bdcbed" font-size="17">Open the GitHub profile to see the current activity.</text>
+  </g>
+</svg>
