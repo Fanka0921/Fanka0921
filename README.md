@@ -8,8 +8,6 @@
   </a>
 </p>
 
-我是 **Mr.Fanka**，8 年 Cocos Creator 主程开发经验。
-
 **开发手记** · <em>Field notes</em>
 
 <a href="https://github.com/Fanka0921?tab=repositories">
