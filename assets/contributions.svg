@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" aria-labelledby="title desc">
   <title id="title">GitHub contributions</title>
-  <desc id="desc">45 contributions across 24 active days, 2025-12-11 / 2026-12-10.</desc>
+  <desc id="desc">46 contributions across 25 active days, 2025-12-12 / 2026-12-11.</desc>
   <style>
     svg { --paper:#f4f0e9; --ink:#303b50; --muted:#585f71; --line:#d9cdbf; --accent:#98664a; --quiet:#e7dfd7; --low:#caa58d; --middle:#a97b65; --high:#865c61; --peak:#5e465d; }
     @media(prefers-color-scheme:dark) { svg { --paper:#161e2e; --ink:#efe3d1; --muted:#b7bac9; --line:#434555; --accent:#e6b38d; --quiet:#29334a; --low:#866372; --middle:#ae7e85; --high:#d49a8d; --peak:#ffe1b1; } }
@@ -9,14 +9,13 @@
   <path d="M27 95h906m-906 141h906" stroke="var(--line)"/>
   <g font-family="Georgia,'Songti SC',SimSun,serif">
     <text x="27" y="36" fill="var(--accent)" font-size="16" letter-spacing="3">THE PAST YEAR</text>
-    <text x="27" y="73" fill="var(--ink)" font-size="30">45 contributions</text>
-    <text x="933" y="73" text-anchor="end" fill="var(--muted)" font-size="22">24 active days</text>
-    <text x="27" y="263" fill="var(--muted)" font-size="18">2025-12-11 / 2026-12-10</text>
+    <text x="27" y="73" fill="var(--ink)" font-size="30">46 contributions</text>
+    <text x="933" y="73" text-anchor="end" fill="var(--muted)" font-size="22">25 active days</text>
+    <text x="27" y="263" fill="var(--muted)" font-size="18">2025-12-12 / 2026-12-11</text>
     <text x="765" y="263" fill="var(--muted)" font-size="17">Less</text>
     <rect x="818" y="251" width="12" height="12" rx="2" fill="var(--quiet)"/><rect x="833" y="251" width="12" height="12" rx="2" fill="var(--low)"/><rect x="848" y="251" width="12" height="12" rx="2" fill="var(--middle)"/><rect x="863" y="251" width="12" height="12" rx="2" fill="var(--high)"/><rect x="878" y="251" width="12" height="12" rx="2" fill="var(--peak)"/>
     <text x="933" y="263" text-anchor="end" fill="var(--muted)" font-size="17">More</text>
   </g>
-  <rect x="27" y="182" width="13" height="13" rx="2" fill="var(--quiet)"><title>2025-12-11: 0</title></rect>
   <rect x="27" y="199" width="13" height="13" rx="2" fill="var(--quiet)"><title>2025-12-12: 0</title></rect>
   <rect x="27" y="216" width="13" height="13" rx="2" fill="var(--quiet)"><title>2025-12-13: 0</title></rect>
   <rect x="44" y="114" width="13" height="13" rx="2" fill="var(--quiet)"><title>2025-12-14: 0</title></rect>
@@ -381,4 +380,5 @@
   <rect x="911" y="148" width="13" height="13" rx="2" fill="var(--quiet)"><title>2026-12-08: 0</title></rect>
   <rect x="911" y="165" width="13" height="13" rx="2" fill="var(--peak)"><title>2026-12-09: 7</title></rect>
   <rect x="911" y="182" width="13" height="13" rx="2" fill="var(--low)"><title>2026-12-10: 1</title></rect>
+  <rect x="911" y="199" width="13" height="13" rx="2" fill="var(--low)"><title>2026-12-11: 1</title></rect>
 </svg>
