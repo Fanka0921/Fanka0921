@@ -3,7 +3,7 @@
     <picture>
       <source media="(max-width: 600px)" srcset="assets/scene-narrow.svg">
       <source media="(prefers-color-scheme: dark)" srcset="assets/scene-dark.svg">
-      <img src="assets/scene-light.svg" width="100%" alt="Mr.Fanka · 游戏开发 · Cocos Creator · 像素角色与鲸鱼动画">
+      <img src="assets/scene-light.svg" width="100%" alt="Janeyloo · 游戏开发 · Cocos Creator · 像素角色与鲸鱼动画">
     </picture>
   </a>
 </p>
